@@ -1,0 +1,114 @@
+.container-fluid{
+    padding-top:3% !important;
+    padding-bottom:3% !important;
+    padding-left:15% !important;
+    padding-right:15% !important;
+}
+
+.navbar{
+    background-color: #B0DB9c !important;
+}
+
+.imageSpace{
+    padding-left: 15%;
+    padding-right: 5%;
+}
+
+.iconSize{
+    padding-left: 1% ;
+    padding-right: 0;
+}
+
+.imgResize{
+    height: 110px;
+    border-radius: 10%;
+}
+
+p{
+    font-family: "Lexend Deca", sans-serif;
+}
+
+h4{
+    font-family: "Lexend Deca", sans-serif;
+}
+
+#classes{
+    background-color: #CAE8BD;
+}
+
+#services{
+    background-color: #B0DB9c;
+}
+
+#head{
+    background-color: #CAE8BD;
+}
+
+#body{
+    background-color: #B0DB9c;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.carouselmg{
+    height: 500px !important;
+    width: 500px !important;
+}
+
+.buttonBig{
+    width: 30%;
+    background-color: lightslategray;
+}
+
+.classCards{
+    background-color: #B0DB9c;
+}
+
+.serviceCards{
+    background-color: #CAE8BD !important;
+    color: black !important;
+}
+
+.imgResize2{
+    height: 60%;
+    width: 30%;
+}
+
+.pfpImg{
+    border-radius: 50%;
+    max-height: 30%;
+    max-width: 30%;
+}
+
+#rivews{
+    align-items: center;
+    background-color: #CAE8BD;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+#footer{
+    background-color: #B0DB9c;
+}
+
+.navColor{
+    color: black !important;
+}
+
+.carousel-control-prev-icon{
+    background-color: black !important; 
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+}
+
+.carousel-control-next-icon{
+    background-color: black !important; 
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+}
+
+.card{
+    margin: 2%;
+}
